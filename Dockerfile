@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1
 
 FROM --platform=${BUILDPLATFORM} tonistiigi/xx:1.10.0@sha256:40fe21f44bb8cddf1eb1226db190d0a984118f62ee02a91b77d99448d28264a6 AS xx
-FROM --platform=${BUILDPLATFORM} lsiobase/alpine:3.24@sha256:7315b19a32460a84b4474993ef33065483ffec792fbc70dbe12eab918aa2bbf4 AS base
+FROM --platform=${BUILDPLATFORM} lsiobase/alpine:3.24@sha256:9c6e3858551c37815ea3362494e1e316bf7f204e8303ff73c860fedbb291882a AS base
 FROM base AS src
 COPY --from=xx / /
 RUN apk --update --no-cache add patch
