@@ -104,7 +104,7 @@ RUN \
     /etc/s6-overlay/s6-rc.d/init-adduser \
     /etc/s6-overlay/s6-rc.d/init-device-perms/dependencies.d/init-adduser \
     /etc/s6-overlay/s6-rc.d/init-os-end/dependencies.d/init-adduser \
-    /etc/s6-overlay/s6-rc.d/user/contents.d/init-adduser
+    /etc/s6-overlay/user-bundles.d/user/contents.d/init-adduser
 
 # copy local files
 COPY root/ /
