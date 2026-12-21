@@ -8,8 +8,8 @@ RUN apk --update --no-cache add patch
 WORKDIR /src/pure-ftpd
 
 # renovate: datasource=github-releases depName=jedisct1/pure-ftpd
-ARG PUREFTPD_VERSION=1.0.54
-ARG PUREFTPD_COMMIT=3fe02789c4f0e5756f3f612e32edee9aa5d49455
+ARG PUREFTPD_VERSION=1.0.55
+ARG PUREFTPD_COMMIT=0267eb1d6588e1da833202b194d7362ca7e43baa
 ADD https://github.com/jedisct1/pure-ftpd.git#${PUREFTPD_COMMIT} .
 
 COPY patchs /src
